@@ -130,3 +130,10 @@ How it works:
     filter: invert(1) !important;
   }
 }
+
+/* shields.io badges */
+p, span {
+  object {
+    vertical-align: -27.5%;
+  }
+}
